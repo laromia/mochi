@@ -28,7 +28,7 @@
       ],
       "category": "Utility",
       "syncDesktopName": "true",
-      "icon": "build/icons"
+      "icon": "build/mochi-icons"
     }
   },
   "dependencies": {
