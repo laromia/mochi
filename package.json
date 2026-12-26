@@ -27,7 +27,8 @@
         "deb"
       ],
       "category": "Utility",
-      "syncDesktopName": "true"
+      "syncDesktopName": "true",
+      "icon": "build/icons"
     }
   },
   "dependencies": {
