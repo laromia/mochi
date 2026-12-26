@@ -103,3 +103,31 @@
   color: #f5efff;
   background: #ffffff20;
 }
+.friend-chat-toolbar {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.friend-chat-toolbar select,
+.friend-chat-toolbar button {
+  min-width: 0;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  padding: 8px 10px;
+  color: #f7eaff;
+  background: rgba(25, 19, 39, 0.75);
+}
+
+.friend-chat-toolbar select {
+  flex: 1;
+}
+
+.friend-chat-toolbar button {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.friend-message {
+  white-space: pre-wrap;
+}

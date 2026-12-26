@@ -81,3 +81,70 @@
   margin-top: 12px;
   color: #c9bce2;
 }
+.study-chat-toolbar {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.study-chat-toolbar select,
+.study-chat-toolbar button {
+  min-width: 0;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  padding: 8px 10px;
+  color: #f7eaff;
+  background: rgba(25, 19, 39, 0.75);
+}
+
+.study-chat-toolbar select {
+  flex: 1;
+}
+
+.study-chat-toolbar button {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.study-chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 270px;
+  overflow-y: auto;
+  margin: 12px 0;
+  padding-right: 4px;
+}
+
+.study-chat-message {
+  border-radius: 14px;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.study-chat-message.user {
+  background: rgba(225, 190, 255, 0.16);
+}
+
+.study-chat-message strong {
+  font-size: 0.82rem;
+}
+
+.study-chat-message p {
+  margin: 5px 0;
+  white-space: pre-wrap;
+}
+
+.study-chat-source,
+.study-chat-empty,
+.study-chat-thinking,
+.study-chat-notice {
+  color: #d7c6e2;
+  font-size: 0.82rem;
+}
+
+.study-chat-empty,
+.study-chat-thinking,
+.study-chat-notice {
+  margin: 8px 0;
+}
