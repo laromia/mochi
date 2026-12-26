@@ -16,6 +16,7 @@ const pythonPath = path.join(backendPath, "venv", "bin", "python");
 
 let nexusProcess = null;
 let packagedServer = null;
+const PACKAGED_APP_PORT = 4174;
 
 async function isNexusRunning() {
   try {
@@ -196,7 +197,7 @@ function startPackagedServer() {
   return new Promise((resolve, reject) => {
     packagedServer.once("error", reject);
 
-    packagedServer.listen(0, "127.0.0.1", () => {
+    packagedServer.listen(PACKAGED_APP_PORT, "127.0.0.1", () => {
       const address = packagedServer.address();
 
       if (!address || typeof address === "string") {
