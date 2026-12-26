@@ -1,0 +1,44 @@
+.camera-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.camera-toggle {
+  background: #e7c7ff;
+  color: #38244d;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.camera-toggle:hover {
+  transform: scale(1.05);
+}
+
+.camera-preview {
+  width: min(280px, 85vw);
+  border: 2px solid #d6adff;
+  border-radius: 20px;
+  transform: scaleX(-1);
+  box-shadow: 0 0 20px #d6adff55;
+}
+
+.camera-error {
+  color: #ffb6c8;
+}
+.hand-status {
+  color: #e7c7ff;
+  font-size: 14px;
+}
+.hand-game-status {
+  color: #e7c7ff;
+  font-size: 14px;
+  line-height: 1.5;
+}

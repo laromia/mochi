@@ -1,0 +1,83 @@
+.study-library {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  color: #f5efff;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+.study-library h2 {
+  margin-top: 0;
+  font-size: 19px;
+}
+
+.study-library > p {
+  color: #c9bce2;
+  font-size: 14px;
+}
+
+.pdf-upload {
+  display: inline-flex;
+  margin: 10px 0;
+  padding: 10px 16px;
+  color: #38244d;
+  background: #e7c7ff;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.pdf-upload input {
+  display: none;
+}
+
+.pdf-name {
+  overflow-wrap: anywhere;
+}
+
+.course-question {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.course-question input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #ffffff40;
+  border-radius: 12px;
+  color: #f5efff;
+  background: #171526;
+}
+
+.course-question button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 12px;
+  color: #38244d;
+  background: #e7c7ff;
+  cursor: pointer;
+}
+
+.course-question button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.course-answer {
+  padding: 12px;
+  border-radius: 12px;
+  background: #ffffff12;
+  line-height: 1.5;
+}
+.course-privacy {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.course-answer small {
+  display: block;
+  margin-top: 12px;
+  color: #c9bce2;
+}

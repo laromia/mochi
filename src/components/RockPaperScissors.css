@@ -1,0 +1,42 @@
+.rps-game h2 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+
+.rps-game > p {
+  color: #c9bce2;
+  line-height: 1.5;
+}
+
+.rps-choices {
+  display: flex;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.rps-choice {
+  width: 58px;
+  height: 58px;
+  border: 1px solid #ffffff30;
+  border-radius: 18px;
+  background: #ffffff16;
+  font-size: 28px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.rps-choice:hover {
+  background: #e7c7ff;
+  transform: translateY(-4px) scale(1.05);
+}
+
+.rps-computer {
+  padding: 10px 12px;
+  background: #ffffff12;
+  border-radius: 12px;
+}
+
+.rps-result {
+  color: #f0ddff;
+  font-weight: 700;
+}
